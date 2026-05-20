@@ -1,0 +1,397 @@
+0 verbose cli C:\Program Files\nodejs\node.exe C:\Program Files\nodejs\node_modules\npm\bin\npm-cli.js
+1 info using npm@11.12.1
+2 info using node@v24.15.0
+3 silly config load:file:C:\Program Files\nodejs\node_modules\npm\npmrc
+4 silly config load:file:C:\Users\Licitacao\Downloads\src\src\.npmrc
+5 silly config load:file:C:\Users\Licitacao\.npmrc
+6 silly config load:file:C:\Users\Licitacao\AppData\Roaming\npm\etc\npmrc
+7 verbose title npm install
+8 verbose argv "install" "--cache" ".\\.npm-cache"
+9 verbose logfile logs-max:10 dir:C:\Users\Licitacao\Downloads\src\src\.npm-cache\_logs\2026-05-20T16_17_07_784Z-
+10 verbose logfile C:\Users\Licitacao\Downloads\src\src\.npm-cache\_logs\2026-05-20T16_17_07_784Z-debug-0.log
+11 silly logfile done cleaning log files
+12 silly packumentCache heap:2348810240 maxSize:587202560 maxEntrySize:293601280
+13 silly idealTree buildDeps
+14 silly reify mark retired [
+14 silly reify   'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\@babel\\code-frame'
+14 silly reify ]
+15 silly reify mark retired [
+15 silly reify   'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\@babel\\compat-data'
+15 silly reify ]
+16 silly reify mark retired [
+16 silly reify   'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\@babel\\core'
+16 silly reify ]
+17 silly reify mark retired [
+17 silly reify   'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\@babel\\generator'
+17 silly reify ]
+18 silly reify mark retired [
+18 silly reify   'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\@babel\\helper-compilation-targets'
+18 silly reify ]
+19 silly reify mark retired [
+19 silly reify   'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\@babel\\helper-globals'
+19 silly reify ]
+20 silly reify mark retired [
+20 silly reify   'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\@babel\\helper-module-imports'
+20 silly reify ]
+21 silly reify mark retired [
+21 silly reify   'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\@babel\\helper-module-transforms'
+21 silly reify ]
+22 silly reify mark retired [
+22 silly reify   'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\@babel\\helper-plugin-utils'
+22 silly reify ]
+23 silly reify mark retired [
+23 silly reify   'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\@babel\\helper-string-parser'
+23 silly reify ]
+24 silly reify mark retired [
+24 silly reify   'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\@babel\\helper-validator-identifier'
+24 silly reify ]
+25 silly reify mark retired [
+25 silly reify   'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\@babel\\helper-validator-option'
+25 silly reify ]
+26 silly reify mark retired [
+26 silly reify   'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\@babel\\helpers'
+26 silly reify ]
+27 silly reify mark retired [
+27 silly reify   'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\@babel\\parser',
+27 silly reify   'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\.bin\\parser',
+27 silly reify   'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\.bin\\parser.cmd',
+27 silly reify   'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\.bin\\parser.ps1'
+27 silly reify ]
+28 silly reify mark retired [
+28 silly reify   'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\@babel\\plugin-transform-react-jsx-self'
+28 silly reify ]
+29 silly reify mark retired [
+29 silly reify   'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\@babel\\plugin-transform-react-jsx-source'
+29 silly reify ]
+30 silly reify mark retired [
+30 silly reify   'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\@babel\\template'
+30 silly reify ]
+31 silly reify mark retired [
+31 silly reify   'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\@babel\\traverse'
+31 silly reify ]
+32 silly reify mark retired [
+32 silly reify   'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\@babel\\types'
+32 silly reify ]
+33 silly reify mark retired [
+33 silly reify   'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\@jridgewell\\gen-mapping'
+33 silly reify ]
+34 silly reify mark retired [
+34 silly reify   'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\@jridgewell\\remapping'
+34 silly reify ]
+35 silly reify mark retired [
+35 silly reify   'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\@jridgewell\\resolve-uri'
+35 silly reify ]
+36 silly reify mark retired [
+36 silly reify   'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\@jridgewell\\sourcemap-codec'
+36 silly reify ]
+37 silly reify mark retired [
+37 silly reify   'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\@jridgewell\\trace-mapping'
+37 silly reify ]
+38 silly reify mark retired [
+38 silly reify   'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\@rolldown\\pluginutils'
+38 silly reify ]
+39 silly reify mark retired [
+39 silly reify   'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\@types\\babel__core'
+39 silly reify ]
+40 silly reify mark retired [
+40 silly reify   'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\@types\\babel__generator'
+40 silly reify ]
+41 silly reify mark retired [
+41 silly reify   'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\@types\\babel__template'
+41 silly reify ]
+42 silly reify mark retired [
+42 silly reify   'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\@types\\babel__traverse'
+42 silly reify ]
+43 silly reify mark retired [
+43 silly reify   'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\@vitejs\\plugin-react'
+43 silly reify ]
+44 silly reify mark retired [
+44 silly reify   'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\baseline-browser-mapping',
+44 silly reify   'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\.bin\\baseline-browser-mapping',
+44 silly reify   'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\.bin\\baseline-browser-mapping.cmd',
+44 silly reify   'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\.bin\\baseline-browser-mapping.ps1'
+44 silly reify ]
+45 silly reify mark retired [
+45 silly reify   'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\browserslist',
+45 silly reify   'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\.bin\\browserslist',
+45 silly reify   'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\.bin\\browserslist.cmd',
+45 silly reify   'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\.bin\\browserslist.ps1'
+45 silly reify ]
+46 silly reify mark retired [
+46 silly reify   'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\caniuse-lite'
+46 silly reify ]
+47 silly reify mark retired [
+47 silly reify   'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\convert-source-map'
+47 silly reify ]
+48 silly reify mark retired [ 'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\debug' ]
+49 silly reify mark retired [
+49 silly reify   'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\electron-to-chromium'
+49 silly reify ]
+50 silly reify mark retired [ 'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\escalade' ]
+51 silly reify mark retired [ 'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\gensync' ]
+52 silly reify mark retired [
+52 silly reify   'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\jsesc',
+52 silly reify   'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\.bin\\jsesc',
+52 silly reify   'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\.bin\\jsesc.cmd',
+52 silly reify   'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\.bin\\jsesc.ps1'
+52 silly reify ]
+53 silly reify mark retired [
+53 silly reify   'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\json5',
+53 silly reify   'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\.bin\\json5',
+53 silly reify   'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\.bin\\json5.cmd',
+53 silly reify   'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\.bin\\json5.ps1'
+53 silly reify ]
+54 silly reify mark retired [
+54 silly reify   'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\lru-cache'
+54 silly reify ]
+55 silly reify mark retired [ 'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\ms' ]
+56 silly reify mark retired [
+56 silly reify   'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\node-releases'
+56 silly reify ]
+57 silly reify mark retired [
+57 silly reify   'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\react-refresh'
+57 silly reify ]
+58 silly reify mark retired [
+58 silly reify   'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\semver',
+58 silly reify   'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\.bin\\semver',
+58 silly reify   'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\.bin\\semver.cmd',
+58 silly reify   'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\.bin\\semver.ps1'
+58 silly reify ]
+59 silly reify mark retired [
+59 silly reify   'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\update-browserslist-db',
+59 silly reify   'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\.bin\\update-browserslist-db',
+59 silly reify   'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\.bin\\update-browserslist-db.cmd',
+59 silly reify   'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\.bin\\update-browserslist-db.ps1'
+59 silly reify ]
+60 silly reify mark retired [ 'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\yallist' ]
+61 silly reify moves {
+61 silly reify   'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\@babel\\code-frame': 'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\@babel\\.code-frame-e976mdSv',
+61 silly reify   'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\@babel\\compat-data': 'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\@babel\\.compat-data-SAnEDzmF',
+61 silly reify   'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\@babel\\core': 'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\@babel\\.core-VTj9PLZ9',
+61 silly reify   'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\@babel\\generator': 'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\@babel\\.generator-BIDDu9SQ',
+61 silly reify   'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\@babel\\helper-compilation-targets': 'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\@babel\\.helper-compilation-targets-va2Shuim',
+61 silly reify   'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\@babel\\helper-globals': 'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\@babel\\.helper-globals-6lBCLcvi',
+61 silly reify   'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\@babel\\helper-module-imports': 'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\@babel\\.helper-module-imports-SiG4Vmmv',
+61 silly reify   'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\@babel\\helper-module-transforms': 'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\@babel\\.helper-module-transforms-PhCX1dfp',
+61 silly reify   'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\@babel\\helper-plugin-utils': 'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\@babel\\.helper-plugin-utils-GaYx0rrR',
+61 silly reify   'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\@babel\\helper-string-parser': 'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\@babel\\.helper-string-parser-MBmuivpL',
+61 silly reify   'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\@babel\\helper-validator-identifier': 'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\@babel\\.helper-validator-identifier-kiEogtTp',
+61 silly reify   'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\@babel\\helper-validator-option': 'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\@babel\\.helper-validator-option-Joa6m4GN',
+61 silly reify   'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\@babel\\helpers': 'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\@babel\\.helpers-P09v0iQM',
+61 silly reify   'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\@babel\\parser': 'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\@babel\\.parser-HdbNNvaB',
+61 silly reify   'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\.bin\\parser': 'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\.bin\\.parser-6dy56sLI',
+61 silly reify   'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\.bin\\parser.cmd': 'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\.bin\\.parser.cmd-2Cj62fbt',
+61 silly reify   'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\.bin\\parser.ps1': 'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\.bin\\.parser.ps1-S8f5JR9N',
+61 silly reify   'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\@babel\\plugin-transform-react-jsx-self': 'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\@babel\\.plugin-transform-react-jsx-self-v4JJ49Tq',
+61 silly reify   'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\@babel\\plugin-transform-react-jsx-source': 'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\@babel\\.plugin-transform-react-jsx-source-Xg3lSbSM',
+61 silly reify   'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\@babel\\template': 'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\@babel\\.template-8ueAKvG6',
+61 silly reify   'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\@babel\\traverse': 'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\@babel\\.traverse-ZGrpSQsx',
+61 silly reify   'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\@babel\\types': 'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\@babel\\.types-lZep71SB',
+61 silly reify   'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\@jridgewell\\gen-mapping': 'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\@jridgewell\\.gen-mapping-oKSS4Y1v',
+61 silly reify   'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\@jridgewell\\remapping': 'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\@jridgewell\\.remapping-ltzqa2SM',
+61 silly reify   'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\@jridgewell\\resolve-uri': 'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\@jridgewell\\.resolve-uri-csRLyg0h',
+61 silly reify   'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\@jridgewell\\sourcemap-codec': 'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\@jridgewell\\.sourcemap-codec-jzF1xKBC',
+61 silly reify   'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\@jridgewell\\trace-mapping': 'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\@jridgewell\\.trace-mapping-finODD0R',
+61 silly reify   'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\@rolldown\\pluginutils': 'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\@rolldown\\.pluginutils-kM4diok7',
+61 silly reify   'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\@types\\babel__core': 'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\@types\\.babel__core-qD86L1yf',
+61 silly reify   'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\@types\\babel__generator': 'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\@types\\.babel__generator-Xf6FMUAb',
+61 silly reify   'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\@types\\babel__template': 'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\@types\\.babel__template-HUqfcsFN',
+61 silly reify   'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\@types\\babel__traverse': 'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\@types\\.babel__traverse-Fs1Pt8wb',
+61 silly reify   'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\@vitejs\\plugin-react': 'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\@vitejs\\.plugin-react-CC76VgLm',
+61 silly reify   'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\baseline-browser-mapping': 'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\.baseline-browser-mapping-e1nWWUad',
+61 silly reify   'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\.bin\\baseline-browser-mapping': 'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\.bin\\.baseline-browser-mapping-SGYekeQ2',
+61 silly reify   'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\.bin\\baseline-browser-mapping.cmd': 'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\.bin\\.baseline-browser-mapping.cmd-mDDQqywa',
+61 silly reify   'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\.bin\\baseline-browser-mapping.ps1': 'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\.bin\\.baseline-browser-mapping.ps1-SETSD85k',
+61 silly reify   'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\browserslist': 'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\.browserslist-sBpJrRqF',
+61 silly reify   'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\.bin\\browserslist': 'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\.bin\\.browserslist-ZoK5pSwk',
+61 silly reify   'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\.bin\\browserslist.cmd': 'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\.bin\\.browserslist.cmd-Nh1j33sa',
+61 silly reify   'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\.bin\\browserslist.ps1': 'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\.bin\\.browserslist.ps1-Dqv4yu3z',
+61 silly reify   'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\caniuse-lite': 'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\.caniuse-lite-VJsA6Sxm',
+61 silly reify   'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\convert-source-map': 'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\.convert-source-map-KhatGVvF',
+61 silly reify   'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\debug': 'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\.debug-UvQZtDVv',
+61 silly reify   'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\electron-to-chromium': 'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\.electron-to-chromium-yvAOlX4K',
+61 silly reify   'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\escalade': 'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\.escalade-UDeRGlJn',
+61 silly reify   'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\gensync': 'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\.gensync-9KB76fTu',
+61 silly reify   'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\jsesc': 'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\.jsesc-VDbt0LW3',
+61 silly reify   'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\.bin\\jsesc': 'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\.bin\\.jsesc-G6wIseO8',
+61 silly reify   'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\.bin\\jsesc.cmd': 'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\.bin\\.jsesc.cmd-53X9qjTc',
+61 silly reify   'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\.bin\\jsesc.ps1': 'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\.bin\\.jsesc.ps1-cRvoLWwY',
+61 silly reify   'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\json5': 'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\.json5-A3zVREME',
+61 silly reify   'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\.bin\\json5': 'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\.bin\\.json5-S50owRgg',
+61 silly reify   'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\.bin\\json5.cmd': 'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\.bin\\.json5.cmd-T83ktof0',
+61 silly reify   'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\.bin\\json5.ps1': 'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\.bin\\.json5.ps1-6mNEOjmR',
+61 silly reify   'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\lru-cache': 'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\.lru-cache-Hl1NSpL7',
+61 silly reify   'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\ms': 'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\.ms-oZCZClvT',
+61 silly reify   'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\node-releases': 'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\.node-releases-grYumFUc',
+61 silly reify   'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\react-refresh': 'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\.react-refresh-LkMRIYgT',
+61 silly reify   'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\semver': 'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\.semver-xTdGcFzt',
+61 silly reify   'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\.bin\\semver': 'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\.bin\\.semver-QbW7026S',
+61 silly reify   'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\.bin\\semver.cmd': 'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\.bin\\.semver.cmd-AoB3lzT0',
+61 silly reify   'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\.bin\\semver.ps1': 'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\.bin\\.semver.ps1-y1Yoqh9f',
+61 silly reify   'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\update-browserslist-db': 'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\.update-browserslist-db-7I0UPYWf',
+61 silly reify   'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\.bin\\update-browserslist-db': 'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\.bin\\.update-browserslist-db-0eQ90Z42',
+61 silly reify   'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\.bin\\update-browserslist-db.cmd': 'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\.bin\\.update-browserslist-db.cmd-gehfHw9X',
+61 silly reify   'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\.bin\\update-browserslist-db.ps1': 'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\.bin\\.update-browserslist-db.ps1-ITi47P6h',
+61 silly reify   'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\yallist': 'C:\\Users\\Licitacao\\Downloads\\src\\src\\node_modules\\.yallist-ge4jrXSX'
+61 silly reify }
+62 silly audit bulk request {
+62 silly audit   '@esbuild/aix-ppc64': [ '0.21.5' ],
+62 silly audit   '@esbuild/android-arm': [ '0.21.5' ],
+62 silly audit   '@esbuild/android-arm64': [ '0.21.5' ],
+62 silly audit   '@esbuild/android-x64': [ '0.21.5' ],
+62 silly audit   '@esbuild/darwin-arm64': [ '0.21.5' ],
+62 silly audit   '@esbuild/darwin-x64': [ '0.21.5' ],
+62 silly audit   '@esbuild/freebsd-arm64': [ '0.21.5' ],
+62 silly audit   '@esbuild/freebsd-x64': [ '0.21.5' ],
+62 silly audit   '@esbuild/linux-arm': [ '0.21.5' ],
+62 silly audit   '@esbuild/linux-arm64': [ '0.21.5' ],
+62 silly audit   '@esbuild/linux-ia32': [ '0.21.5' ],
+62 silly audit   '@esbuild/linux-loong64': [ '0.21.5' ],
+62 silly audit   '@esbuild/linux-mips64el': [ '0.21.5' ],
+62 silly audit   '@esbuild/linux-ppc64': [ '0.21.5' ],
+62 silly audit   '@esbuild/linux-riscv64': [ '0.21.5' ],
+62 silly audit   '@esbuild/linux-s390x': [ '0.21.5' ],
+62 silly audit   '@esbuild/linux-x64': [ '0.21.5' ],
+62 silly audit   '@esbuild/netbsd-x64': [ '0.21.5' ],
+62 silly audit   '@esbuild/openbsd-x64': [ '0.21.5' ],
+62 silly audit   '@esbuild/sunos-x64': [ '0.21.5' ],
+62 silly audit   '@esbuild/win32-arm64': [ '0.21.5' ],
+62 silly audit   '@esbuild/win32-ia32': [ '0.21.5' ],
+62 silly audit   '@esbuild/win32-x64': [ '0.21.5' ],
+62 silly audit   '@remix-run/router': [ '1.23.2' ],
+62 silly audit   '@rollup/rollup-android-arm-eabi': [ '4.60.4' ],
+62 silly audit   '@rollup/rollup-android-arm64': [ '4.60.4' ],
+62 silly audit   '@rollup/rollup-darwin-arm64': [ '4.60.4' ],
+62 silly audit   '@rollup/rollup-darwin-x64': [ '4.60.4' ],
+62 silly audit   '@rollup/rollup-freebsd-arm64': [ '4.60.4' ],
+62 silly audit   '@rollup/rollup-freebsd-x64': [ '4.60.4' ],
+62 silly audit   '@rollup/rollup-linux-arm-gnueabihf': [ '4.60.4' ],
+62 silly audit   '@rollup/rollup-linux-arm-musleabihf': [ '4.60.4' ],
+62 silly audit   '@rollup/rollup-linux-arm64-gnu': [ '4.60.4' ],
+62 silly audit   '@rollup/rollup-linux-arm64-musl': [ '4.60.4' ],
+62 silly audit   '@rollup/rollup-linux-loong64-gnu': [ '4.60.4' ],
+62 silly audit   '@rollup/rollup-linux-loong64-musl': [ '4.60.4' ],
+62 silly audit   '@rollup/rollup-linux-ppc64-gnu': [ '4.60.4' ],
+62 silly audit   '@rollup/rollup-linux-ppc64-musl': [ '4.60.4' ],
+62 silly audit   '@rollup/rollup-linux-riscv64-gnu': [ '4.60.4' ],
+62 silly audit   '@rollup/rollup-linux-riscv64-musl': [ '4.60.4' ],
+62 silly audit   '@rollup/rollup-linux-s390x-gnu': [ '4.60.4' ],
+62 silly audit   '@rollup/rollup-linux-x64-gnu': [ '4.60.4' ],
+62 silly audit   '@rollup/rollup-linux-x64-musl': [ '4.60.4' ],
+62 silly audit   '@rollup/rollup-openbsd-x64': [ '4.60.4' ],
+62 silly audit   '@rollup/rollup-openharmony-arm64': [ '4.60.4' ],
+62 silly audit   '@rollup/rollup-win32-arm64-msvc': [ '4.60.4' ],
+62 silly audit   '@rollup/rollup-win32-ia32-msvc': [ '4.60.4' ],
+62 silly audit   '@rollup/rollup-win32-x64-gnu': [ '4.60.4' ],
+62 silly audit   '@rollup/rollup-win32-x64-msvc': [ '4.60.4' ],
+62 silly audit   '@supabase/auth-js': [ '2.106.1' ],
+62 silly audit   '@supabase/functions-js': [ '2.106.1' ],
+62 silly audit   '@supabase/phoenix': [ '0.4.2' ],
+62 silly audit   '@supabase/postgrest-js': [ '2.106.1' ],
+62 silly audit   '@supabase/realtime-js': [ '2.106.1' ],
+62 silly audit   '@supabase/storage-js': [ '2.106.1' ],
+62 silly audit   '@supabase/supabase-js': [ '2.106.1' ],
+62 silly audit   '@types/estree': [ '1.0.8' ],
+62 silly audit   '@vladmandic/face-api': [ '1.7.15' ],
+62 silly audit   esbuild: [ '0.21.5' ],
+62 silly audit   fsevents: [ '2.3.3' ],
+62 silly audit   'iceberg-js': [ '0.8.1' ],
+62 silly audit   'js-tokens': [ '4.0.0' ],
+62 silly audit   'loose-envify': [ '1.4.0' ],
+62 silly audit   nanoid: [ '3.3.12' ],
+62 silly audit   picocolors: [ '1.1.1' ],
+62 silly audit   postcss: [ '8.5.15' ],
+62 silly audit   react: [ '18.3.1' ],
+62 silly audit   'react-dom': [ '18.3.1' ],
+62 silly audit   'react-router': [ '6.30.3' ],
+62 silly audit   'react-router-dom': [ '6.30.3' ],
+62 silly audit   rollup: [ '4.60.4' ],
+62 silly audit   scheduler: [ '0.23.2' ],
+62 silly audit   'source-map-js': [ '1.2.1' ],
+62 silly audit   tslib: [ '2.8.1' ],
+62 silly audit   vite: [ '5.4.21' ]
+62 silly audit }
+63 http fetch POST 200 https://registry.npmjs.org/-/npm/v1/security/advisories/bulk 622ms
+64 silly audit report {
+64 silly audit report   esbuild: [
+64 silly audit report     {
+64 silly audit report       id: 1102341,
+64 silly audit report       url: 'https://github.com/advisories/GHSA-67mh-4wv8-2f99',
+64 silly audit report       title: 'esbuild enables any website to send any requests to the development server and read the response',
+64 silly audit report       severity: 'moderate',
+64 silly audit report       vulnerable_versions: '<=0.24.2',
+64 silly audit report       cwe: [Array],
+64 silly audit report       cvss: [Object]
+64 silly audit report     }
+64 silly audit report   ],
+64 silly audit report   vite: [
+64 silly audit report     {
+64 silly audit report       id: 1116229,
+64 silly audit report       url: 'https://github.com/advisories/GHSA-4w7w-66w2-5vf9',
+64 silly audit report       title: 'Vite Vulnerable to Path Traversal in Optimized Deps `.map` Handling',
+64 silly audit report       severity: 'moderate',
+64 silly audit report       vulnerable_versions: '<=6.4.1',
+64 silly audit report       cwe: [Array],
+64 silly audit report       cvss: [Object]
+64 silly audit report     }
+64 silly audit report   ]
+64 silly audit report }
+65 silly packumentCache corgi:https://registry.npmjs.org/esbuild cache-miss
+66 silly packumentCache corgi:https://registry.npmjs.org/vite cache-miss
+67 http cache https://registry.npmjs.org/esbuild 22ms (cache hit)
+68 silly packumentCache corgi:https://registry.npmjs.org/esbuild set size:885757 disposed:false
+69 http cache https://registry.npmjs.org/vite 35ms (cache hit)
+70 silly packumentCache corgi:https://registry.npmjs.org/vite set size:2246766 disposed:false
+71 silly REMOVE node_modules/yallist
+72 silly REMOVE node_modules/update-browserslist-db
+73 silly REMOVE node_modules/semver
+74 silly REMOVE node_modules/react-refresh
+75 silly REMOVE node_modules/node-releases
+76 silly REMOVE node_modules/ms
+77 silly REMOVE node_modules/lru-cache
+78 silly REMOVE node_modules/json5
+79 silly REMOVE node_modules/jsesc
+80 silly REMOVE node_modules/gensync
+81 silly REMOVE node_modules/escalade
+82 silly REMOVE node_modules/electron-to-chromium
+83 silly REMOVE node_modules/debug
+84 silly REMOVE node_modules/convert-source-map
+85 silly REMOVE node_modules/caniuse-lite
+86 silly REMOVE node_modules/browserslist
+87 silly REMOVE node_modules/baseline-browser-mapping
+88 silly REMOVE node_modules/@vitejs/plugin-react
+89 silly REMOVE node_modules/@types/babel__traverse
+90 silly REMOVE node_modules/@types/babel__template
+91 silly REMOVE node_modules/@types/babel__generator
+92 silly REMOVE node_modules/@types/babel__core
+93 silly REMOVE node_modules/@rolldown/pluginutils
+94 silly REMOVE node_modules/@jridgewell/trace-mapping
+95 silly REMOVE node_modules/@jridgewell/sourcemap-codec
+96 silly REMOVE node_modules/@jridgewell/resolve-uri
+97 silly REMOVE node_modules/@jridgewell/remapping
+98 silly REMOVE node_modules/@jridgewell/gen-mapping
+99 silly REMOVE node_modules/@babel/types
+100 silly REMOVE node_modules/@babel/traverse
+101 silly REMOVE node_modules/@babel/template
+102 silly REMOVE node_modules/@babel/plugin-transform-react-jsx-source
+103 silly REMOVE node_modules/@babel/plugin-transform-react-jsx-self
+104 silly REMOVE node_modules/@babel/parser
+105 silly REMOVE node_modules/@babel/helpers
+106 silly REMOVE node_modules/@babel/helper-validator-option
+107 silly REMOVE node_modules/@babel/helper-validator-identifier
+108 silly REMOVE node_modules/@babel/helper-string-parser
+109 silly REMOVE node_modules/@babel/helper-plugin-utils
+110 silly REMOVE node_modules/@babel/helper-module-transforms
+111 silly REMOVE node_modules/@babel/helper-module-imports
+112 silly REMOVE node_modules/@babel/helper-globals
+113 silly REMOVE node_modules/@babel/helper-compilation-targets
+114 silly REMOVE node_modules/@babel/generator
+115 silly REMOVE node_modules/@babel/core
+116 silly REMOVE node_modules/@babel/compat-data
+117 silly REMOVE node_modules/@babel/code-frame
+118 verbose cwd C:\Users\Licitacao\Downloads\src\src
+119 verbose os Windows_NT 10.0.19045
+120 verbose node v24.15.0
+121 verbose npm  v11.12.1
+122 verbose exit 0
+123 info ok
